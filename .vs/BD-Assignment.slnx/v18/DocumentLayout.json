@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\services\\iplookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\services\\iplookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\services\\iiplookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\services\\iiplookupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\controllers\\ipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\controllers\\ipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\controllers\\countriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\models\\countryinforesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\models\\countryinforesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\repositories\\icountryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\repositories\\icountryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\repositories\\countryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\repositories\\countryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\models\\blockattemptlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\models\\blockattemptlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\backgroundservices\\temporaryblockcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\backgroundservices\\temporaryblockcleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\models\\temporaryblockrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\models\\temporaryblockrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|d:\\iti part2\\advancedc#\\bd-assignment\\bd-assignment\\models\\blockcountryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D743D408-66D7-1AF6-3667-DD0584658ED6}|BD-Assignment\\BD-Assignment.csproj|solutionrelative:bd-assignment\\models\\blockcountryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IIpLookupService.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Services\\IIpLookupService.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Services\\IIpLookupService.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Services\\IIpLookupService.cs",
+              "RelativeToolTip": "BD-Assignment\\Services\\IIpLookupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:26:27.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Program.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Program.cs",
+              "RelativeToolTip": "BD-Assignment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:40:15.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CountryInfoResponse.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\CountryInfoResponse.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Models\\CountryInfoResponse.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\CountryInfoResponse.cs",
+              "RelativeToolTip": "BD-Assignment\\Models\\CountryInfoResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:23:20.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CountriesController.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\CountriesController.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Controllers\\CountriesController.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\CountriesController.cs",
+              "RelativeToolTip": "BD-Assignment\\Controllers\\CountriesController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:20:55.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IpController.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\IpController.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Controllers\\IpController.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\IpController.cs",
+              "RelativeToolTip": "BD-Assignment\\Controllers\\IpController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:21:22.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\LogsController.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Controllers\\LogsController.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Controllers\\LogsController.cs",
+              "RelativeToolTip": "BD-Assignment\\Controllers\\LogsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:21:44.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IpLookupService.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Services\\IpLookupService.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Services\\IpLookupService.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Services\\IpLookupService.cs",
+              "RelativeToolTip": "BD-Assignment\\Services\\IpLookupService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:26:46.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICountryRepository.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Repositories\\ICountryRepository.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Repositories\\ICountryRepository.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Repositories\\ICountryRepository.cs",
+              "RelativeToolTip": "BD-Assignment\\Repositories\\ICountryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:24:06.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CountryRepository.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Repositories\\CountryRepository.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Repositories\\CountryRepository.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Repositories\\CountryRepository.cs",
+              "RelativeToolTip": "BD-Assignment\\Repositories\\CountryRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:24:21.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BlockAttemptLog.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\BlockAttemptLog.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Models\\BlockAttemptLog.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\BlockAttemptLog.cs",
+              "RelativeToolTip": "BD-Assignment\\Models\\BlockAttemptLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:23:07.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TemporaryBlockCleanupService.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\BackgroundServices\\TemporaryBlockCleanupService.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\BackgroundServices\\TemporaryBlockCleanupService.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\BackgroundServices\\TemporaryBlockCleanupService.cs",
+              "RelativeToolTip": "BD-Assignment\\BackgroundServices\\TemporaryBlockCleanupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:30:04.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TemporaryBlockRequest.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\TemporaryBlockRequest.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Models\\TemporaryBlockRequest.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\TemporaryBlockRequest.cs",
+              "RelativeToolTip": "BD-Assignment\\Models\\TemporaryBlockRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:22:54.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BlockCountryRequest.cs",
+              "DocumentMoniker": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\BlockCountryRequest.cs",
+              "RelativeDocumentMoniker": "BD-Assignment\\Models\\BlockCountryRequest.cs",
+              "ToolTip": "D:\\ITI PART2\\advancedC#\\BD-Assignment\\BD-Assignment\\Models\\BlockCountryRequest.cs",
+              "RelativeToolTip": "BD-Assignment\\Models\\BlockCountryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T18:22:33.818Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
